@@ -1,0 +1,566 @@
+{
+  "title": "Modern Group Theory in Physics Seminar — Unified Reading Packet",
+  "subtitle": "Curated ArXiv Excerpts with Unified Notation & Weekly Bridge Notes",
+  "term": "Spring 2027",
+  "schedule_summary": "Fridays, 14:00–15:30 (UTC+8) · Feb 26 – May 28, 2027",
+  "sources": {
+    "ragone_2022_gqML": {
+      "short": "Ragone et al. (2022)",
+      "arxiv": "2210.07980",
+      "title": "Representation Theory for Geometric Quantum Machine Learning"
+    },
+    "zeng_2015_qimm": {
+      "short": "Zeng, Chen, Zhou & Wen (2015)",
+      "arxiv": "1508.02595",
+      "title": "Quantum Information Meets Quantum Matter"
+    },
+    "harrow_2013_sym": {
+      "short": "Harrow (2013)",
+      "arxiv": "1308.6595",
+      "title": "The Church of the Symmetric Subspace"
+    },
+    "mele_2024_haar": {
+      "short": "Mele (2024)",
+      "arxiv": "2307.08956",
+      "title": "Introduction to Haar Measure Tools in Quantum Information"
+    },
+    "gottesman_2009_qec": {
+      "short": "Gottesman (2009)",
+      "arxiv": "0904.2557",
+      "title": "An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation"
+    },
+    "cano_2020_tqc": {
+      "short": "Cano & Bradlyn (2020)",
+      "arxiv": "2006.04890",
+      "title": "Band Representations and Topological Quantum Chemistry"
+    },
+    "fisher_2022_rqc": {
+      "short": "Fisher et al. (2022)",
+      "arxiv": "2207.14280",
+      "title": "Random Quantum Circuits"
+    },
+    "cirac_2021_tns": {
+      "short": "Cirac et al. (2021)",
+      "arxiv": "2011.12127",
+      "title": "MPS and PEPS: Concepts, Symmetries, and Theorems"
+    },
+    "bartlett_2007_qrf": {
+      "short": "Bartlett, Rudolph & Spekkens (2007)",
+      "arxiv": "quant-ph/0610030",
+      "title": "Reference Frames, Superselection Rules, and Quantum Information"
+    },
+    "faist_2020_covqec": {
+      "short": "Faist et al. (2020)",
+      "arxiv": "1902.07714",
+      "title": "Continuous Symmetries and Approximate Quantum Error Correction"
+    },
+    "kitaev_2003_anyons": {
+      "short": "Kitaev (2003)",
+      "arxiv": "quant-ph/9707021",
+      "title": "Fault-Tolerant Quantum Computation by Anyons"
+    },
+    "ragone_2024_bp": {
+      "short": "Ragone et al. (2024)",
+      "arxiv": "2309.09342",
+      "title": "A Lie Algebraic Theory of Barren Plateaus for Deep Parameterized Quantum Circuits"
+    },
+    "senthil_2015_spt": {
+      "short": "Senthil (2015)",
+      "arxiv": "1405.4015",
+      "title": "Symmetry-Protected Topological Phases of Quantum Matter"
+    },
+    "moudgalya_2022_scars": {
+      "short": "Moudgalya, Regnault & Bernevig (2022)",
+      "arxiv": "2109.00548",
+      "title": "Quantum Many-Body Scars and Hilbert Space Fragmentation"
+    },
+    "ares_2023_asym": {
+      "short": "Ares, Murciano & Calabrese (2023)",
+      "arxiv": "2207.14693",
+      "title": "Entanglement Asymmetry as a Probe of Symmetry Breaking"
+    },
+    "mcgreevy_2023_gensym": {
+      "short": "McGreevy (2023)",
+      "arxiv": "2204.03045",
+      "title": "Generalized Symmetries in Condensed Matter"
+    },
+    "shao_2023_noninv": {
+      "short": "Shao (2023)",
+      "arxiv": "2308.00747",
+      "title": "What's Done Cannot Be Undone: TASI Lectures on Non-Invertible Symmetries"
+    }
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "date": "2027-02-26",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "title": "Symmetries in QM: Projective Representations & H^2(G, U(1))",
+      "title_tex": "Symmetries in QM: Projective Representations \\& $H^2(G, U(1))$",
+      "connection": "Opening lecture establishing why physical symmetries in Hilbert space act projectively via 2-cocycles $\\omega(g,h) \\in H^2(G,U(1))$, setting the foundation for both Pauli groups (Week 5) and SPT edge modes (Weeks 8 and 12).",
+      "notation_bridge": [
+        "Ragone et al. write group representations as $R(g)$ on a Hilbert space $\\mathcal{H}$; we unify linear/projective symmetry operators as $U(g)$ (or $V(g)$ on virtual MPS bonds).",
+        "Zeng et al. denote the projective 2-cocycle as $\\omega(g_1, g_2) \\in U(1)$ with $M(g_1) M(g_2) = \\omega(g_1, g_2) M(g_1 g_2)$ and time-reversal as $\\mathcal{T}$."
+      ],
+      "reading_focus": [
+        "Ragone et al. (pp. 6–10): Abstracting physical symmetries into finite and continuous groups and linear representations.",
+        "Zeng et al. (pp. 295–305): Exact definition of projective representations, equivalence classes in $H^2(G, U(1))$, and anti-unitary time-reversal Kramers pairs ($\\mathcal{T}^2 = -I$)."
+      ],
+      "excerpts": [
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 6,
+          "end_page": 10,
+          "section_label": "Sec. V–VI.A–B: Symmetries, Groups & Representations"
+        },
+        {
+          "source": "zeng_2015_qimm",
+          "start_page": 295,
+          "end_page": 305,
+          "section_label": "Sec. 10.2.2–10.2.3: Projective Reps, H^2(G,U(1)) & Time Reversal"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "date": "2027-03-05",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "title": "Finite Groups, Characters, Reducibility & Schur's Lemma",
+      "title_tex": "Finite Groups, Characters, Reducibility \\& Schur's Lemma",
+      "connection": "Building on Week 1's group actions, we decompose reducible representations into irreducible sectors via Maschke's theorem, Schur's Lemma, and character orthogonality — the backbone of block-diagonalization and non-Abelian Fourier transforms.",
+      "notation_bridge": [
+        "Ragone et al. denote the isotypic decomposition as $\\mathcal{H} \\cong \\bigoplus_\\lambda \\mathcal{Q}_\\lambda \\otimes \\mathcal{M}_\\lambda$ (irrep space $\\otimes$ multiplicity space).",
+        "Irrep characters are $\\chi_\\lambda(g) = \\mathrm{Tr}[U_\\lambda(g)]$; projection onto sector $\\lambda$ uses $P_\\lambda = \\frac{d_\\lambda}{|G|} \\sum_g \\chi_\\lambda^*(g) U(g)$."
+      ],
+      "reading_focus": [
+        "Ragone et al. (pp. 10–14): Subrepresentations, complete reducibility (Maschke), tensor products, and dual/adjoint representations.",
+        "Ragone et al. (pp. 19–24): Schur's Lemma, Great Orthogonality, character tables, and isotypic block decomposition."
+      ],
+      "excerpts": [
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 10,
+          "end_page": 14,
+          "section_label": "Sec. VI.B: Reducibility, Tensor Products & Dual Reps"
+        },
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 19,
+          "end_page": 24,
+          "section_label": "Sec. VI.D: Schur's Lemma, Characters & Isotypic Decomposition"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "date": "2027-03-12",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "title": "Compact Lie Groups, Lie Algebras & Commutant Algebras (DFS)",
+      "title_tex": "Compact Lie Groups, Lie Algebras \\& Commutant Algebras (DFS)",
+      "connection": "Extending Week 2 from finite to compact Lie groups via the exponential map and Lie algebras $\\mathfrak{g}$, we connect Wedderburn's commutant decomposition directly to decoherence-free subsystems (DFS) and $SU(N)$ spin symmetries.",
+      "notation_bridge": [
+        "Continuous symmetry group $G$ has Lie algebra $\\mathfrak{g}$ (skew-Hermitian generators $iH_k$ in physics/Ragone conventions).",
+        "The commutant algebra is $\\mathcal{C} = \\mathrm{Comm}(G) = \\{A : [A, U(g)] = 0\\,\\forall g\\in G\\}$; Wedderburn's theorem splits $\\mathcal{C} \\cong \\bigoplus_\\lambda I_{d_\\lambda} \\otimes \\mathcal{B}(\\mathcal{M}_\\lambda)$."
+      ],
+      "reading_focus": [
+        "Ragone et al. (pp. 14–19): Matrix Lie groups, Lie algebras, exponential map, adjoint action, and $\\mathfrak{su}(2)/\\mathfrak{su}(N)$ examples.",
+        "Ragone et al. (pp. 27–30): Commutants, double-commutant structure, and how block-diagonal commutants yield noiseless subsystems."
+      ],
+      "excerpts": [
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 14,
+          "end_page": 19,
+          "section_label": "Sec. VI.C: Lie Groups and Lie Algebras"
+        },
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 27,
+          "end_page": 30,
+          "section_label": "Sec. VII.C: Commutants and Block-Diagonal Structure"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "date": "2027-03-19",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Bridge (QI + QMB)",
+      "title": "Schur–Weyl Duality & the Symmetric Subspace",
+      "title_tex": "Schur--Weyl Duality \\& the Symmetric Subspace",
+      "connection": "Combining Weeks 2 and 3, Schur–Weyl duality pairs the commuting actions of $S_n$ and $U(d)$ on $(\\mathbb{C}^d)^{\\otimes n}$ — our central bridge powering tomography, de Finetti limits, and Week 7's Weingarten calculus.",
+      "notation_bridge": [
+        "Both Ragone et al. and Harrow decompose $(\\mathbb{C}^d)^{\\otimes n} \\cong \\bigoplus_{\\lambda \\vdash n} \\mathcal{Q}_\\lambda \\otimes \\mathcal{P}_\\lambda$ ($U(d)$ Weyl module $\\otimes$ $S_n$ Specht module).",
+        "Harrow writes the symmetric subspace as $\\vee^n \\mathbb{C}^d = \\mathrm{Sym}^n(\\mathbb{C}^d)$ with projector $\\Pi_{\\mathrm{sym}} = \\frac{1}{n!}\\sum_{\\pi \\in S_n} P_\\pi$."
+      ],
+      "reading_focus": [
+        "Ragone et al. (pp. 30–31): Compact overview of Schur–Weyl duality as a double-commutant theorem.",
+        "Harrow (pp. 2–12): Explicit dimension & basis of $\\mathrm{Sym}^n(\\mathbb{C}^d)$, operators on the symmetric subspace, optimal state estimation, cloning, and the quantum de Finetti theorem."
+      ],
+      "excerpts": [
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 30,
+          "end_page": 31,
+          "section_label": "Sec. VII.D: Schur–Weyl Duality Overview"
+        },
+        {
+          "source": "harrow_2013_sym",
+          "start_page": 2,
+          "end_page": 12,
+          "section_label": "Sec. 1–2: Symmetric Subspace, Estimation, Cloning & de Finetti"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "date": "2027-03-26",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Quantum Information",
+      "title": "Pauli, Clifford & Symplectic Groups: Stabilizer QEC",
+      "title_tex": "Pauli, Clifford \\& Symplectic Groups: Stabilizer QEC",
+      "connection": "Returning to Week 1's central extensions, the $n$-qubit Pauli group $\\mathcal{P}_n$ extends $\\mathbb{F}_2^{2n}$ via a symplectic 2-cocycle; its Abelian subgroups define stabilizer codes and its normalizer defines the Clifford group $\\mathcal{C}_n$.",
+      "notation_bridge": [
+        "Gottesman denotes the $n$-qubit Pauli group by $\\mathsf{P}_n$ (our $\\mathcal{P}_n$), the stabilizer subgroup by $S$, its normalizer by $N(S)$, and the Clifford group by $\\mathcal{C}_n$ with $\\mathcal{C}_n/\\mathcal{P}_n \\cong \\mathrm{Sp}(2n, \\mathbb{F}_2)$.",
+        "Binary symplectic representation maps $X^a Z^b \\mapsto (a \\mid b) \\in \\mathbb{F}_2^{2n}$ with symplectic inner product $\\langle (a|b), (a'|b') \\rangle = a\\cdot b' + b\\cdot a' \\pmod 2$."
+      ],
+      "reading_focus": [
+        "Gottesman (pp. 8–16): Stabilizer codes, CSS and $\\mathrm{GF}(4)$ constructions, logical Pauli operators $N(S)/S$, and the Clifford group / Gottesman–Knill theorem.",
+        "Gottesman (pp. 22–23): Transversal logical gates (setting up Week 9's Eastin–Knill no-go theorem)."
+      ],
+      "excerpts": [
+        {
+          "source": "gottesman_2009_qec",
+          "start_page": 8,
+          "end_page": 16,
+          "section_label": "Sec. 2.3 & 3.1–3.5: Stabilizer Codes, Logical Paulis & Clifford Group"
+        },
+        {
+          "source": "gottesman_2009_qec",
+          "start_page": 22,
+          "end_page": 23,
+          "section_label": "Sec. 4.3: Transversal Gates"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "date": "2027-04-02",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Many-Body",
+      "title": "Space Groups, Magnetic Groups & Topological Quantum Chemistry",
+      "title_tex": "Space Groups, Magnetic Groups \\& Topological Quantum Chemistry",
+      "connection": "Applying Week 2's induced representations and Week 1's projective actions to crystal lattices: inducing orbitals from real-space Wyckoff positions to momentum space classifies trivial vs. topological electronic bands.",
+      "notation_bridge": [
+        "Cano & Bradlyn write a space group element as $\\{R|\\mathbf{t}\\} \\in G$, site-symmetry group at Wyckoff position $\\mathbf{q}$ as $G_{\\mathbf{q}}$, and little group at wavevector $\\mathbf{k}$ as $G_{\\mathbf{k}}$.",
+        "Band representations $\\rho_G = (\\rho \\uparrow G)$ are induced representations of site-symmetry irreps $\\rho$ to the full space group $G$."
+      ],
+      "reading_focus": [
+        "Cano & Bradlyn (pp. 3–9): Point/space groups, Wyckoff positions, little groups, and constructing Elementary Band Representations (EBRs) via induction.",
+        "Cano & Bradlyn (pp. 10–17): Compatibility relations, Smith normal form for symmetry indicators, disconnected EBRs, and obstructed atomic limits."
+      ],
+      "excerpts": [
+        {
+          "source": "cano_2020_tqc",
+          "start_page": 3,
+          "end_page": 17,
+          "section_label": "Sec. 2–5.2: Crystal Symmetry, EBRs, Compatibility & Symmetry Indicators"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "date": "2027-04-09",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Bridge (QI + QMB)",
+      "title": "Haar Randomness, Unitary t-Designs & Weingarten Calculus",
+      "title_tex": "Haar Randomness, Unitary $t$-Designs \\& Weingarten Calculus",
+      "connection": "Using Week 4's Schur–Weyl commutant on $t$ replicas, Haar integration reduces to inverting the $S_t$ Gram matrix (Weingarten calculus) — unifying classical shadows in QI with statistical mechanics mappings of random quantum circuits in QMB.",
+      "notation_bridge": [
+        "Mele denotes the $k$-fold Haar twirl as $\\mathcal{M}^{(k)}_{\\mu_H}(O) = \\int d\\mu_H(U)\\, U^{\\otimes k} O (U^\\dagger)^{\\otimes k}$ (we also write $\\Phi^{(t)}(O)$ with $t=k$); Weingarten matrix elements are $\\mathrm{Wg}(\\sigma\\tau^{-1}, d)$.",
+        "Fisher et al. map each Haar-averaged 2-qubit brickwork gate to classical $S_t$ permutation spins (Ising spins for $t=2$ purity / 2nd Rényi entropy)."
+      ],
+      "reading_focus": [
+        "Mele (pp. 3–10): Haar measure, moment operators, Schur–Weyl commutant, and exact Weingarten formula.",
+        "Mele (pp. 23–27 & 40–43): Exact unitary $t$-designs and classical shadow tomography.",
+        "Fisher et al. (pp. 12–19): Mapping 1+1D random unitary circuits to classical $S_t$ statistical mechanics and the entanglement membrane."
+      ],
+      "excerpts": [
+        {
+          "source": "mele_2024_haar",
+          "start_page": 3,
+          "end_page": 10,
+          "section_label": "Sec. 3: Haar Measure, Moment Operators & Weingarten Calculus"
+        },
+        {
+          "source": "mele_2024_haar",
+          "start_page": 23,
+          "end_page": 27,
+          "section_label": "Sec. 7: Unitary t-Designs"
+        },
+        {
+          "source": "mele_2024_haar",
+          "start_page": 40,
+          "end_page": 43,
+          "section_label": "Sec. 9.4: Classical Shadow Tomography"
+        },
+        {
+          "source": "fisher_2022_rqc",
+          "start_page": 12,
+          "end_page": 19,
+          "section_label": "Sec. 2.6 & 3.1: Quantum-Classical Mapping & Entanglement Membrane"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "date": "2027-04-16",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Many-Body",
+      "title": "Symmetric Tensor Networks & 1D SPT Phases",
+      "title_tex": "Symmetric Tensor Networks \\& 1D SPT Phases",
+      "connection": "Week 1's projective representations $H^2(G, U(1))$ come alive physically on the virtual bonds of injective Matrix Product States (MPS), classifying 1D gapped symmetric phases and protecting exact entanglement-spectrum degeneracies.",
+      "notation_bridge": [
+        "Cirac et al. write a physical symmetry $u_g$ pushing through an MPS tensor $A$ as $u_g A = e^{i\\phi_g} (V_g \\otimes V_g^\\dagger) A$, where $V_g V_h = \\omega(g,h) V_{gh}$ carries the projective class $[\\omega] \\in H^2(G, U(1))$.",
+        "Zeng et al. illustrate this concretely with the spin-1 AKLT / Haldane chain and its dangling spin-1/2 edge modes."
+      ],
+      "reading_focus": [
+        "Zeng et al. (pp. 292–295): Spin-1 AKLT chain, valence-bond picture, and protected fractionalized boundary spin-1/2 modes.",
+        "Cirac et al. (pp. 30–36): Symmetric MPS, the fundamental theorem pushing physical symmetries to virtual bonds, 1D SPT classification, and Lieb–Schultz–Mattis / Kramers constraints."
+      ],
+      "excerpts": [
+        {
+          "source": "zeng_2015_qimm",
+          "start_page": 292,
+          "end_page": 295,
+          "section_label": "Sec. 10.2.1: 1D SPT Motivating Examples (AKLT / Haldane Chain)"
+        },
+        {
+          "source": "cirac_2021_tns",
+          "start_page": 30,
+          "end_page": 36,
+          "section_label": "Sec. III.A.1–3: Symmetric MPS, 1D SPTs, Edge Modes & LSM"
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "date": "2027-04-23",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Information",
+      "title": "Quantum Reference Frames, Asymmetry & Covariant QEC (Eastin–Knill)",
+      "title_tex": "Quantum Reference Frames, Asymmetry \\& Covariant QEC (Eastin--Knill)",
+      "connection": "Combining Week 3's compact Lie groups and Week 5's transversal gates, we study $G$-covariant channels, superselection rules, and why continuous symmetries obstruct exact QEC (Eastin–Knill) yet permit quantitative approximate covariant codes.",
+      "notation_bridge": [
+        "Bartlett et al. denote the group-twirling superoperator as $\\mathcal{G}(\\rho) = \\int_G dg\\, U(g) \\rho U(g)^\\dagger$ and classify decoherence-free/relational subsystems by irrep labels $q$.",
+        "Faist et al. define $G$-covariant encoding isometries $V: \\mathcal{H}_L \\to \\bigotimes_i \\mathcal{H}_i$ satisfying $V U_L(g) = (\\bigotimes_i U_i(g)) V$ and bound erasure infidelity $\\varepsilon$ via generator spreads $\\Delta T$."
+      ],
+      "reading_focus": [
+        "Bartlett, Rudolph & Spekkens (pp. 4–9): Operational equivalence of lacking a reference frame, superselection rules, and $\\mathcal{G}$-twirling.",
+        "Faist et al. (pp. 3–9 & 14–16): Core trade-off bounds for continuous-symmetry covariant codes and the approximate Eastin–Knill theorem."
+      ],
+      "excerpts": [
+        {
+          "source": "bartlett_2007_qrf",
+          "start_page": 4,
+          "end_page": 9,
+          "section_label": "Sec. II: Reference Frames, Superselection Rules & G-Twirling"
+        },
+        {
+          "source": "faist_2020_covqec",
+          "start_page": 3,
+          "end_page": 9,
+          "section_label": "Summary, Setup & Covariant Code Inaccuracy Bounds"
+        },
+        {
+          "source": "faist_2020_covqec",
+          "start_page": 14,
+          "end_page": 16,
+          "section_label": "Approximate Eastin–Knill Theorem"
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "date": "2027-04-30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Bridge (QMB + QI)",
+      "title": "Discrete Gauge Theories, Kitaev Quantum Doubles D(G) & Topological QEC",
+      "title_tex": "Discrete Gauge Theories, Kitaev Quantum Doubles $D(G)$ \\& Topological QEC",
+      "connection": "Synthesizing Week 2's finite-group representation theory and Week 5's stabilizer codes, Kitaev's quantum double $D(G)$ generalizes the $\\mathbb{Z}_2$ toric code to arbitrary finite groups $G$, yielding non-Abelian anyons labeled by conjugacy classes and centralizer irreps.",
+      "notation_bridge": [
+        "Kitaev labels lattice links by group elements $|g\\rangle$ ($g \\in G$), vertex gauge projectors $A_v = \\frac{1}{|G|}\\sum_g A_v^g$, and plaquette flatness projectors $B_p$.",
+        "Irreducible quasiparticle sectors of $D(G)$ correspond to pairs $(C, \\pi)$: a conjugacy class $C \\subset G$ (magnetic flux) and an irrep $\\pi$ of its centralizer $Z_G(r_C)$ (electric charge)."
+      ],
+      "reading_focus": [
+        "Kitaev (pp. 2–7): The $\\mathbb{Z}_2$ toric code as both a stabilizer QEC code and a topologically ordered Hamiltonian with Abelian $e, m$ anyons.",
+        "Kitaev (pp. 10–15 & 23–25): Generalizing to arbitrary finite groups $G$, the Drinfeld quantum double $D(G)$, ribbon operators, and braiding/fusion rules."
+      ],
+      "excerpts": [
+        {
+          "source": "kitaev_2003_anyons",
+          "start_page": 2,
+          "end_page": 7,
+          "section_label": "Sec. 1–2: Toric Code Stabilizer Hamiltonian & Abelian Anyons"
+        },
+        {
+          "source": "kitaev_2003_anyons",
+          "start_page": 10,
+          "end_page": 15,
+          "section_label": "Sec. 4–5: Quantum Double Model D(G) & Algebraic Structure"
+        },
+        {
+          "source": "kitaev_2003_anyons",
+          "start_page": 23,
+          "end_page": 25,
+          "section_label": "Sec. 6: Topological Ribbon Operators, Braiding & Fusion"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "date": "2027-05-07",
+      "part": "Part III: Research Frontiers",
+      "track": "Quantum Information",
+      "title": "Dynamical Lie Algebras, Equivariant QML & Barren Plateaus",
+      "title_tex": "Dynamical Lie Algebras, Equivariant QML \\& Barren Plateaus",
+      "connection": "Putting Week 3's Lie algebras and Week 7's Haar 2-designs to work at the research frontier: the dynamical Lie algebra $\\mathfrak{g}$ generated by circuit gates exactly determines gradient variance scaling and barren plateaus.",
+      "notation_bridge": [
+        "Given circuit generators $\\mathcal{G} = \\{H_k\\}$, the Dynamical Lie Algebra is $\\mathfrak{g} = \\langle i\\mathcal{G} \\rangle_{\\mathrm{Lie}} \\subseteq \\mathfrak{su}(2^n)$, decomposed into reductive blocks $\\mathfrak{g} = \\mathfrak{c} \\oplus \\bigoplus_j \\mathfrak{g}_j$.",
+        "The $\\mathfrak{g}$-purity $\\mathcal{P}_{\\mathfrak{g}}(\\rho) = \\mathrm{Tr}[\\rho_{\\mathfrak{g}}^2]$ governs the exact variance $\\mathrm{Var}_\\theta[\\ell(\\theta)] \\propto \\mathcal{P}_{\\mathfrak{g}}(\\rho)\\mathcal{P}_{\\mathfrak{g}}(O) / \\dim(\\mathfrak{g})$."
+      ],
+      "reading_focus": [
+        "Ragone et al. (2024, pp. 1–10): Exact Lie-algebraic variance theorem unifying expressibility, entanglement, and observable locality as causes of barren plateaus.",
+        "Ragone et al. (2022, pp. 31–32): Constructing $G$-equivariant quantum circuits using commutant generators."
+      ],
+      "excerpts": [
+        {
+          "source": "ragone_2024_bp",
+          "start_page": 1,
+          "end_page": 10,
+          "section_label": "Main Text & Methods: Lie-Algebraic Theory of Barren Plateaus"
+        },
+        {
+          "source": "ragone_2022_gqML",
+          "start_page": 31,
+          "end_page": 32,
+          "section_label": "Sec. VII.E: Equivariant Quantum Neural Networks"
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "date": "2027-05-14",
+      "part": "Part III: Research Frontiers",
+      "track": "Quantum Many-Body / QI",
+      "title": "Higher-D SPT Phases, Group Cohomology H^{d+1}(G, U(1)) & 't Hooft Anomalies",
+      "title_tex": "Higher-D SPT Phases, Group Cohomology $H^{d+1}(G, U(1))$ \\& 't Hooft Anomalies",
+      "connection": "Generalizing Week 8's 1D $H^2(G, U(1))$ classification to higher spatial dimensions $d \\ge 2$, where nontrivial $(d+1)$-cocycles produce anomalous non-on-site boundary symmetries ('t Hooft anomalies) and non-Clifford SPT transversal gates.",
+      "notation_bridge": [
+        "Senthil emphasizes physical boundary anomalies and gauging responses (linking back to Week 10's gauging map $G \\to D_\\omega(G)$).",
+        "Zeng et al. construct the explicit 2D $\\mathbb{Z}_2$ CZX model and fixed-point ground states directly from $(d+1)$-cocycles $\\nu_{d+1} \\in H^{d+1}(G, U(1))$."
+      ],
+      "reading_focus": [
+        "Senthil (pp. 7–13): Physical picture of 2D bosonic SPT phases, edge anomalies, and relation to gauge theories.",
+        "Zeng et al. (pp. 323–328 & 335–338): Concrete 2D CZX lattice model with non-on-site boundary $\\mathbb{Z}_2$ action, and the general $H^{d+1}(G, U(1))$ group cohomology construction."
+      ],
+      "excerpts": [
+        {
+          "source": "senthil_2015_spt",
+          "start_page": 7,
+          "end_page": 13,
+          "section_label": "Sec. III: Bosonic SPT Phases in d = 2"
+        },
+        {
+          "source": "zeng_2015_qimm",
+          "start_page": 323,
+          "end_page": 328,
+          "section_label": "Sec. 10.4.2: The 2D CZX Model & Boundary Anomaly"
+        },
+        {
+          "source": "zeng_2015_qimm",
+          "start_page": 335,
+          "end_page": 338,
+          "section_label": "Sec. 10.5: General Group Cohomology Construction H^{d+1}(G, U(1))"
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2027-05-21",
+      "part": "Part III: Research Frontiers",
+      "track": "Bridge (QMB + QI)",
+      "title": "Symmetry-Resolved Entanglement, Scars & Commutant Algebras",
+      "title_tex": "Symmetry-Resolved Entanglement, Scars \\& Commutant Algebras",
+      "connection": "Extending Weeks 3 and 9 into non-equilibrium quantum many-body dynamics: group twirling defines entanglement asymmetry (probing the quantum Mpemba effect), while spectrum-generating and commutant algebras explain scars and Hilbert space fragmentation beyond ordinary groups.",
+      "notation_bridge": [
+        "Ares et al. measure subsystem symmetry breaking via $\\Delta S_A = S(\\rho_{A,Q}) - S(\\rho_A)$, where $\\rho_{A,Q} = \\sum_q \\Pi_q \\rho_A \\Pi_q$ is precisely the $U(1)$-twirled state from Week 9!",
+        "Moudgalya et al. formalize scar towers via raising operators $Q^\\dagger$ ($[H, Q^\\dagger]|\\psi_n\\rangle = \\omega Q^\\dagger|\\psi_n\\rangle$) and Hilbert space fragmentation via exponentially many Krylov subspaces."
+      ],
+      "reading_focus": [
+        "Ares, Murciano & Calabrese (pp. 1–6): Charged moments, Rényi entanglement asymmetry, dynamical symmetry restoration, and the quantum Mpemba effect.",
+        "Moudgalya, Regnault & Bernevig (pp. 13–17 & 35–40): Spectrum-generating algebras for quantum many-body scars and Krylov-subspace fragmentation."
+      ],
+      "excerpts": [
+        {
+          "source": "ares_2023_asym",
+          "start_page": 1,
+          "end_page": 6,
+          "section_label": "Main Text: Entanglement Asymmetry & Quantum Mpemba Effect"
+        },
+        {
+          "source": "moudgalya_2022_scars",
+          "start_page": 13,
+          "end_page": 17,
+          "section_label": "Sec. 3.1: Towers of QMBS & Spectrum-Generating Algebras"
+        },
+        {
+          "source": "moudgalya_2022_scars",
+          "start_page": 35,
+          "end_page": 40,
+          "section_label": "Sec. 6.1–6.2: Hilbert Space Fragmentation & Krylov Subspaces"
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2027-05-28",
+      "part": "Part III: Research Frontiers",
+      "track": "Frontier Synthesis",
+      "title": "Beyond Groups: Higher-Form & Non-Invertible (Categorical) Symmetries",
+      "title_tex": "Beyond Groups: Higher-Form \\& Non-Invertible (Categorical) Symmetries",
+      "connection": "Closing the semester by transcending ordinary 0-form groups: Week 10's toric code re-emerges as a spontaneously broken 1-form symmetry, and lattice Kramers–Wannier duality exemplifies a non-invertible fusion-category symmetry.",
+      "notation_bridge": [
+        "McGreevy denotes $p$-form symmetry operators supported on codimension-$(p+1)$ manifolds as $U_g(M_{D-p-1})$ acting on $p$-dimensional charged operators (lines for $p=1$).",
+        "Shao constructs the lattice Kramers–Wannier operator $\\mathsf{D}$ in the transverse-field Ising chain obeying the non-invertible Ising fusion algebra $\\mathsf{D}^2 = (1 + \\eta) T$ rather than a group inverse."
+      ],
+      "reading_focus": [
+        "McGreevy (pp. 5–12 & 21–24): Higher-form symmetries, topological order as spontaneous 1-form symmetry breaking, and overview of categorical symmetries.",
+        "Shao (pp. 28–34): Explicit lattice construction of the non-invertible Kramers–Wannier duality symmetry on the transverse-field Ising spin chain."
+      ],
+      "excerpts": [
+        {
+          "source": "mcgreevy_2023_gensym",
+          "start_page": 5,
+          "end_page": 12,
+          "section_label": "Higher-Form Symmetries & Topological Order as SSB"
+        },
+        {
+          "source": "mcgreevy_2023_gensym",
+          "start_page": 21,
+          "end_page": 24,
+          "section_label": "Categorical / Non-Invertible Symmetries Overview"
+        },
+        {
+          "source": "shao_2023_noninv",
+          "start_page": 28,
+          "end_page": 34,
+          "section_label": "Sec. 3.3: Non-Invertible Kramers–Wannier Symmetry on the Ising Lattice"
+        }
+      ]
+    }
+  ]
+}

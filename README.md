@@ -54,7 +54,7 @@ Each session runs **90 minutes**:
 | 13 | 2027-05-21 | Bridge (QMB + QI) | Paper Talk | Symmetry-Resolved Entanglement, Scars & Commutant Algebras | TBD (Sign up!) | [Week 13](sessions/week-13-sre-scars-commutants/README.md) |
 | 14 | 2027-05-28 | Frontier Synthesis | Paper Talk + Wrap-Up | Beyond Groups: Higher-Form & Non-Invertible Symmetries | TBD + All | [Week 14](sessions/week-14-generalized-symmetries/README.md) |
 
-See [`SYLLABUS.md`](SYLLABUS.md) for the full mathematical roadmap and [`REFERENCES.md`](REFERENCES.md) for textbooks, reviews, and landmark papers.
+See [`SYLLABUS.md`](SYLLABUS.md) for the full mathematical roadmap, [`REFERENCES.md`](REFERENCES.md) for textbooks and arXiv tutorials, and [`reader/READER_GUIDE.md`](reader/READER_GUIDE.md) for the unified 225-page seminar reading packet cut from open-access arXiv papers.
 
 ---
 
@@ -82,7 +82,12 @@ python3 scripts/generate_calendar.py
 │   ├── CALENDAR.md               # Auto-generated full calendar & prep tracker
 │   └── seminar-spring-2027.ics   # RFC 5545 iCalendar file
 ├── scripts/
-│   └── generate_calendar.py      # Regenerates .ics and CALENDAR.md from schedule.json
+│   ├── generate_calendar.py      # Regenerates .ics and CALENDAR.md from schedule.json
+│   ├── download_sources.py       # Downloads open-access arXiv tutorial PDFs locally
+│   └── build_reader_packet.py    # Cuts exact paper pages + LaTeX bridge notes into unified PDF
+├── reader/
+│   ├── manifest.json             # Verified per-week arXiv section/page cuts & notation bridges
+│   └── READER_GUIDE.md           # Full page-cut map & local build instructions
 ├── sessions/
 │   ├── README.md                 # Index of weekly session directories
 │   ├── _template/                # Session README & LaTeX notes templates

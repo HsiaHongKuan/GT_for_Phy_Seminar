@@ -37,3 +37,9 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Local compiled seminar reading packet & downloaded arXiv source PDFs
+reader/source_pdfs/
+reader/output/
+reader/build/
+
