@@ -1,0 +1,504 @@
+{
+  "seminar_title": "Modern Group Theory in Physics Seminar",
+  "subtitle": "Applications to Quantum Many-Body Physics and Quantum Information",
+  "term": "Spring 2027",
+  "timezone_label": "UTC+8",
+  "utc_offset": "+08:00",
+  "default_day": "Friday",
+  "default_start_time": "14:00",
+  "default_end_time": "15:30",
+  "default_location": "TBD (Seminar Room / Hybrid Zoom Link)",
+  "uid_domain": "modern-group-theory-seminar.local",
+  "sessions": [
+    {
+      "week": 1,
+      "date": "2027-02-26",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "format": "Foundational Lecture",
+      "title": "Symmetries in Quantum Mechanics: Wigner's Theorem, Projective Representations & H^2(G, U(1))",
+      "speaker": "Organizer",
+      "location": "TBD",
+      "folder": "sessions/week-01-projective-reps",
+      "summary": "Unitary and anti-unitary symmetry actions (Wigner's theorem), projective representations, 2-cocycles and the Schur multiplier H^2(G, U(1)), central extensions, Kramers degeneracy, and why projective representations unify spin-1/2, magnetic translations, SPT edge modes, and Pauli groups.",
+      "math_topics": [
+        "Wigner's theorem (unitary vs. anti-unitary operators)",
+        "Projective representations & 2-cocycles omega(g, h)",
+        "Central extensions & second group cohomology H^2(G, U(1))",
+        "Time-reversal symmetry & Kramers theorem"
+      ],
+      "physics_apps": [
+        "SU(2) double cover of SO(3) and spin-1/2 particles",
+        "Magnetic translation group in Landau levels",
+        "Preview: Pauli group as central extension & 1D SPT boundary modes"
+      ],
+      "guiding_questions": [
+        "Why does ray invariance in Hilbert space force projective representations rather than ordinary linear representations?",
+        "How do distinct cohomology classes in H^2(Z_2 x Z_2, U(1)) distinguish a trivial spin-0 state from a spin-1/2 projective doublet?",
+        "What changes mathematically when a symmetry is anti-unitary (e.g., time reversal Z_2^T)?"
+      ],
+      "readings": [
+        "S. Weinberg, The Quantum Theory of Fields, Vol. 1, Ch. 2 (Symmetries & Projective Representations)",
+        "H. Georgi, Lie Algebras in Particle Physics, Ch. 1",
+        "M. Tinkham, Group Theory and Quantum Mechanics, Ch. 1-3"
+      ]
+    },
+    {
+      "week": 2,
+      "date": "2027-03-05",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "format": "Foundational Lecture",
+      "title": "Finite Groups, Character Theory, Induced Representations & Non-Abelian Quantum Fourier Transform",
+      "speaker": "Organizer",
+      "location": "TBD",
+      "folder": "sessions/week-02-finite-groups-qft",
+      "summary": "Maschke's theorem, Schur's Lemma, orthogonality of characters, regular representation, induced representations (Mackey theory), and Fourier analysis on finite groups, with applications to Hamiltonian block-diagonalization and the quantum Hidden Subgroup Problem.",
+      "math_topics": [
+        "Maschke's theorem, Schur's Lemma, and Great Orthogonality Theorem",
+        "Character tables, projection operators, and regular representation",
+        "Induced representations and Frobenius reciprocity",
+        "Fourier transform over finite non-Abelian groups"
+      ],
+      "physics_apps": [
+        "Symmetry-adapted basis & block-diagonalization of many-body Hamiltonians",
+        "Selection rules and degeneracy splitting under symmetry breaking",
+        "Quantum Fourier Transform over finite groups & Hidden Subgroup Problem (HSP)"
+      ],
+      "guiding_questions": [
+        "How does the character projection formula constructively decompose a many-body Hilbert space into irrep sectors?",
+        "Why is the Abelian Hidden Subgroup Problem efficiently solvable via QFT while the non-Abelian case (e.g., symmetric and dihedral groups) requires entangled measurements across coset states?",
+        "How does Frobenius reciprocity simplify finding how irreps restrict or induce between a group and a subgroup?"
+      ],
+      "readings": [
+        "J.-P. Serre, Linear Representations of Finite Groups, Part I",
+        "M. S. Dresselhaus, G. Dresselhaus & A. Jorio, Group Theory: Application to the Physics of Condensed Matter, Ch. 1-4",
+        "A. M. Childs & W. van Dam, Quantum algorithms for algebraic problems, Rev. Mod. Phys. 82, 1 (2010)"
+      ]
+    },
+    {
+      "week": 3,
+      "date": "2027-03-12",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Foundations / Bridge",
+      "format": "Foundational Lecture",
+      "title": "Compact Lie Groups, Weights, Young Tableaux & Decoherence-Free Subsystems",
+      "speaker": "Organizer",
+      "location": "TBD",
+      "folder": "sessions/week-03-lie-groups-tensors",
+      "summary": "Lie groups and Lie algebras (su(N), so(N)), root and weight lattices, highest-weight irreps, Young tableaux for SU(N) tensor products, Casimir invariants, Wigner-Eckart theorem, and applications to SU(N) quantum magnetism and noiseless quantum subsystems.",
+      "math_topics": [
+        "Compact Lie groups, Lie algebras, and exponential map",
+        "Roots, weights, highest-weight irreps, and Casimir operators",
+        "Young tableaux and Clebsch-Gordan decomposition for SU(N)",
+        "Wigner-Eckart theorem and 3j/6j recoupling symbols"
+      ],
+      "physics_apps": [
+        "SU(2) Heisenberg models and SU(N) ultracold-atom magnetism",
+        "Noiseless / decoherence-free subspaces and subsystems (DFS) under collective noise",
+        "Angular momentum recoupling as the backbone of symmetric tensor networks"
+      ],
+      "guiding_questions": [
+        "How does the commutant of a collective noise algebra determine the dimension of decoherence-free subsystems?",
+        "Why do Young tableaux simultaneously encode both SU(N) tensor decompositions and S_n representations?",
+        "What structural simplification does the Wigner-Eckart theorem provide for matrix elements of symmetric tensor operators?"
+      ],
+      "readings": [
+        "A. Zee, Group Theory in a Nutshell for Physicists, Part IV & V",
+        "W. Fulton & J. Harris, Representation Theory: A First Course (selected chapters on su(N))",
+        "D. A. Lidar & K. B. Whaley, Decoherence-Free Subspaces and Subsystems (2003)"
+      ]
+    },
+    {
+      "week": 4,
+      "date": "2027-03-19",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Bridge (QI + QMB)",
+      "format": "Foundational Lecture",
+      "title": "Schur-Weyl Duality: S_n Meets U(d), Symmetric Subspaces & the Quantum Schur Transform",
+      "speaker": "Organizer",
+      "location": "TBD",
+      "folder": "sessions/week-04-schur-weyl",
+      "summary": "The central bridge between permutation symmetry and unitary symmetry on n qudits: Schur-Weyl decomposition, Young symmetrizers, the symmetric subspace, efficient quantum Schur transforms, and applications to tomography, spectrum estimation, and quantum de Finetti theorems.",
+      "math_topics": [
+        "Commuting actions of S_n and U(d) on (C^d)^{otimes n}",
+        "Schur-Weyl decomposition into Weyl and Specht modules",
+        "Symmetric subspace and permutation-invariant states",
+        "Quantum Schur transform circuit structure"
+      ],
+      "physics_apps": [
+        "Optimal quantum spectrum estimation and full state tomography",
+        "Quantum de Finetti theorems and mean-field limits in many-body systems",
+        "Permutation-invariant quantum codes and SU(d)-invariant spin Hamiltonians"
+      ],
+      "guiding_questions": [
+        "Why is the symmetric subspace dimension polynomial in n for fixed local dimension d, and what does this imply for permutationally symmetric many-body states?",
+        "How does measuring the Young diagram label lambda extract the eigenvalues of an unknown density matrix rho^{otimes n}?",
+        "In what sense is Schur-Weyl duality a double-commutant theorem?"
+      ],
+      "readings": [
+        "A. W. Harrow, Applications of coherent classical communication and the Schur transform to quantum information theory (MIT PhD Thesis, 2005)",
+        "D. Bacon, I. L. Chuang & A. W. Harrow, Efficient Quantum Circuits for Schur and Clebsch-Gordan Transforms, Phys. Rev. Lett. 97, 170502 (2006)",
+        "A. W. Harrow, The Church of the Symmetric Subspace (2013)"
+      ]
+    },
+    {
+      "week": 5,
+      "date": "2027-03-26",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part I: Foundational Toolkit",
+      "track": "Quantum Information",
+      "format": "Foundational Lecture",
+      "title": "Pauli, Clifford & Symplectic Groups: Stabilizer Formalism and Quantum Error Correction",
+      "speaker": "Organizer",
+      "location": "TBD",
+      "folder": "sessions/week-05-pauli-clifford-qec",
+      "summary": "The Heisenberg-Weyl / Pauli group as a central extension of the symplectic vector space F_2^{2n}, the Clifford group as its normalizer, mapping to Sp(2n, F_2), stabilizer codes, CSS codes, the Gottesman-Knill theorem, and the Clifford hierarchy.",
+      "math_topics": [
+        "n-qubit Pauli group P_n, symplectic inner product over F_2^{2n}",
+        "Clifford group C_n as normalizer of P_n and quotient C_n / P_n = Sp(2n, F_2)",
+        "Abelian isotropic subgroups and stabilizer codes ([[n, k, d]])",
+        "Clifford hierarchy and transversal logical gates"
+      ],
+      "physics_apps": [
+        "Stabilizer QEC, CSS codes, and classical simulability (Gottesman-Knill)",
+        "Multi-qubit Clifford group as a unitary 3-design",
+        "Stabilizer Hamiltonians: cluster states and the toric code"
+      ],
+      "guiding_questions": [
+        "How does the symplectic form on F_2^{2n} reduce commutation checking of n-qubit Pauli strings to linear algebra over F_2?",
+        "Why do Clifford gates form a unitary 3-design for qubits, and why do they fail to be a 4-design?",
+        "How can a stabilizer code be viewed simultaneously as a commuting-projector many-body Hamiltonian?"
+      ],
+      "readings": [
+        "D. Gottesman, Stabilizer Codes and Quantum Error Correction (Caltech PhD Thesis, 1997)",
+        "M. A. Nielsen & I. L. Chuang, Quantum Computation and Quantum Information, Ch. 10",
+        "H. Zhu, Multiqubit Clifford groups are unitary 3-designs, Phys. Rev. A 96, 062336 (2017)"
+      ]
+    },
+    {
+      "week": 6,
+      "date": "2027-04-02",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Many-Body",
+      "format": "Hybrid (Mini-Lecture + Paper Walkthrough)",
+      "title": "Space Groups, Magnetic Groups & Topological Quantum Chemistry",
+      "speaker": "Organizer + Discussant",
+      "location": "TBD",
+      "folder": "sessions/week-06-space-groups-tqc",
+      "summary": "Crystallographic space groups (symmorphic vs. non-symmorphic), little groups in the Brillouin zone, magnetic Shubnikov corepresentations, elementary band representations induced from Wyckoff positions, symmetry indicators, and Lieb-Schultz-Mattis constraints.",
+      "math_topics": [
+        "Space group extensions (point group & lattice translations, non-symmorphic twists)",
+        "Little co-groups, star of k, and Brillouin-zone compatibility relations",
+        "Corepresentations of magnetic (anti-unitary) space groups",
+        "Elementary band representations (EBRs) via induced representations"
+      ],
+      "physics_apps": [
+        "Topological Quantum Chemistry: classifying topological insulators from symmetry eigenvalues",
+        "Obstructed atomic limits, fragile topology, and higher-order topological insulators",
+        "Lieb-Schultz-Mattis (LSM) ingappability theorems from projective lattice symmetries"
+      ],
+      "guiding_questions": [
+        "How does inducing representations from real-space Wyckoff orbitals to momentum-space Bloch bands diagnose non-trivial band topology?",
+        "Why do non-symmorphic symmetries enforce unavoidable band crossings (hourglass fermions / Dirac points)?",
+        "How do spin groups extend magnetic space groups to classify altermagnets in the weak spin-orbit limit?"
+      ],
+      "readings": [
+        "C. J. Bradley & A. P. Cracknell, The Mathematical Theory of Symmetry in Solids (reference)",
+        "B. Bradlyn et al., Topological quantum chemistry, Nature 547, 298 (2017)",
+        "H. C. Po, A. Vishwanath & H. Watanabe, Symmetry-based indicators of band topology in the 230 space groups, Nat. Commun. 8, 50 (2017)"
+      ]
+    },
+    {
+      "week": 7,
+      "date": "2027-04-09",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Bridge (QI + QMB)",
+      "format": "Hybrid (Mini-Lecture + Paper Walkthrough)",
+      "title": "Haar Randomness, Unitary t-Designs & Weingarten Calculus",
+      "speaker": "Organizer + Discussant",
+      "location": "TBD",
+      "folder": "sessions/week-07-haar-weingarten",
+      "summary": "Evaluating moments of Haar-random unitaries via Schur-Weyl duality and the Weingarten function, unitary t-designs, classical shadow tomography, and the statistical mechanics mapping of random unitary circuits and measurement-induced phase transitions.",
+      "math_topics": [
+        "Haar measure on U(d) and t-fold twirling channel",
+        "Commutant of U^{otimes t} otimes (U^*)^{otimes t} via S_t",
+        "Weingarten function Wg(sigma, d) and large-d asymptotics",
+        "Exact and approximate unitary t-designs"
+      ],
+      "physics_apps": [
+        "Classical shadows and randomized benchmarking in quantum information",
+        "Random quantum circuits mapped to classical statistical mechanics models of S_t spins",
+        "Page curve, operator spreading, and measurement-induced entanglement phase transitions"
+      ],
+      "guiding_questions": [
+        "How does the Gram matrix of permutation operators invert to yield the Weingarten function?",
+        "Why does Haar averaging a 1+1D random brickwork circuit produce an effective Ising/Potts-like statistical mechanics model for Renyi entropies?",
+        "What observables can be efficiently predicted using local Clifford vs. global Clifford classical shadows?"
+      ],
+      "readings": [
+        "A. A. Mele, Introduction to Haar Measure Tools in Quantum Information: A Beginner's Tutorial, Quantum 8, 1340 (2024)",
+        "B. Collins, S. Matsumoto & J. Novak, The Weingarten Calculus, Notices AMS 69, 734 (2022)",
+        "M. P. A. Fisher, V. Khemani, A. Nahum & S. Vijay, Random Quantum Circuits, Annu. Rev. Condens. Matter Phys. 14, 335 (2023)"
+      ]
+    },
+    {
+      "week": 8,
+      "date": "2027-04-16",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Many-Body",
+      "format": "Hybrid (Mini-Lecture + Paper Walkthrough)",
+      "title": "Symmetric Tensor Networks & 1D Symmetry-Protected Topological (SPT) Phases",
+      "speaker": "Organizer + Discussant",
+      "location": "TBD",
+      "folder": "sessions/week-08-symmetric-tns-spt",
+      "summary": "Encoding Abelian and non-Abelian global symmetries directly into Matrix Product States (MPS) via Wigner-Eckart decomposition, the fundamental theorem of MPS, projective symmetry actions on virtual bonds, and the H^2(G, U(1)) classification of 1D gapped symmetric phases.",
+      "math_topics": [
+        "G-invariant tensors: decomposition into degeneracy and Clebsch-Gordan structural tensors",
+        "Injective MPS and the fundamental theorem of MPS",
+        "Virtual bond projective representation V_g V_h = omega(g, h) V_{gh}",
+        "Cohomology invariants and entanglement spectrum degeneracy"
+      ],
+      "physics_apps": [
+        "Haldane phase of the spin-1 AKLT and Heisenberg chains",
+        "Protected fractionalized edge modes and string order parameters",
+        "Block-sparse speedups in U(1)- and SU(2)-symmetric DMRG/TEBD algorithms"
+      ],
+      "guiding_questions": [
+        "Why must the entanglement spectrum of a 1D SPT ground state exhibit exact degeneracies protected by the projective class [omega] in H^2(G, U(1))?",
+        "How does separating degeneracy tensors from Clebsch-Gordan structural tensors reduce both memory and contraction cost in SU(2)-symmetric MPS?",
+        "What happens to the classification when time-reversal or reflection symmetry is included?"
+      ],
+      "readings": [
+        "F. Pollmann, A. M. Turner, E. Berg & M. Oshikawa, Entanglement spectrum of a topological phase in one dimension, Phys. Rev. B 81, 064439 (2010)",
+        "X. Chen, Z.-C. Gu & X.-G. Wen, Classification of gapped symmetric phases in one-dimensional spin systems, Phys. Rev. B 83, 035107 (2011)",
+        "S. Singh, R. N. C. Pfeifer & G. Vidal, Tensor network decompositions in the presence of a global symmetry, Phys. Rev. A 82, 050301(R) (2010)"
+      ]
+    },
+    {
+      "week": 9,
+      "date": "2027-04-23",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Quantum Information",
+      "format": "Hybrid (Mini-Lecture + Paper Walkthrough)",
+      "title": "Quantum Reference Frames, Resource Theory of Asymmetry & Covariant QEC (Eastin-Knill)",
+      "speaker": "Organizer + Discussant",
+      "location": "TBD",
+      "folder": "sessions/week-09-qrf-eastin-knill",
+      "summary": "Symmetry-constrained quantum operations (G-covariant channels), superselection rules and quantum reference frames, measures of asymmetry (modes of asymmetry & quantum Fisher information), the Eastin-Knill no-go theorem for continuous transversal logical gates, and approximate covariant QEC.",
+      "math_topics": [
+        "G-covariant quantum channels and group twirling superoperators",
+        "Lie-group structure of transversal logical operators on a code space",
+        "Modes of asymmetry and quantum Fisher information bounds",
+        "Approximate error correction bounds for continuous symmetries"
+      ],
+      "physics_apps": [
+        "Eastin-Knill theorem: why no exact QEC code admits a universal transversal gate set",
+        "Approximate covariant codes and holographic (AdS/CFT) bulk-boundary symmetries",
+        "Quantum clocks, reference frames, and conservation laws in quantum thermodynamics"
+      ],
+      "guiding_questions": [
+        "How does the Lie-group compactness of transversal logical gates force the connected component of the identity to act trivially on an exact error-detecting code?",
+        "How do approximate covariant QEC codes circumvent Eastin-Knill, and what is the fundamental trade-off between error fidelity and physical system size?",
+        "Why are quantum Fisher information and skew information monotones under symmetric operations?"
+      ],
+      "readings": [
+        "B. Eastin & E. Knill, Restrictions on Transversal Encoded Quantum Gate Sets, Phys. Rev. Lett. 102, 110502 (2009)",
+        "P. Faist et al., Continuous Symmetries and Approximate Quantum Error Correction, Phys. Rev. X 10, 041018 (2020)",
+        "S. D. Bartlett, T. Rudolph & R. W. Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79, 555 (2007)"
+      ]
+    },
+    {
+      "week": 10,
+      "date": "2027-04-30",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part II: Core Applications & Bridges",
+      "track": "Bridge (QMB + QI)",
+      "format": "Hybrid (Mini-Lecture + Paper Walkthrough)",
+      "title": "Discrete Gauge Theories, Kitaev Quantum Doubles D(G) & Topological Error Correction",
+      "speaker": "Organizer + Discussant",
+      "location": "TBD",
+      "folder": "sessions/week-10-quantum-doubles",
+      "summary": "Gauging a finite global symmetry G on the lattice to obtain Kitaev's quantum double model D(G), classifying anyonic excitations (dyons) by conjugacy classes and centralizer irreps, ribbon operators, modular S and T matrices, and preparing non-Abelian topological order via measurement.",
+      "math_topics": [
+        "Hopf / Drinfeld quantum double D(G) of a finite group G",
+        "Irreps of D(G): pairs (C, pi) of conjugacy classes and centralizer irreps",
+        "Fusion rules, braiding R-matrices, and modular S, T matrices",
+        "Lattice gauging / Kramers-Wannier duality map"
+      ],
+      "physics_apps": [
+        "Abelian (Z_2 toric code) vs. non-Abelian (S_3, D_4) topological phases",
+        "Topological quantum memory and braiding-based quantum computation",
+        "Constant-depth preparation of non-Abelian topological order using adaptive measurements"
+      ],
+      "guiding_questions": [
+        "How does gauging a non-Abelian group G such as S_3 produce non-Abelian anyons with quantum dimension > 1?",
+        "Why are magnetic fluxes labeled by conjugacy classes of G while electric charges living on a flux are labeled by irreps of its centralizer?",
+        "How can adaptive measurement and feedforward bypass Lieb-Robinson light-cone bounds to prepare D(G) ground states in constant depth?"
+      ],
+      "readings": [
+        "A. Yu. Kitaev, Fault-tolerant quantum computation by anyons, Ann. Phys. 303, 2 (2003)",
+        "J. Preskill, Lecture Notes on Quantum Computation: Ch. 9 (Topological Quantum Computation)",
+        "N. Tantivasadakarn, A. Vishwanath & R. Verresen, Hierarchy of Topological Order From Finite-Depth Unitaries, Measurement, and Feedforward, PRX Quantum 4, 020339 (2023)"
+      ]
+    },
+    {
+      "week": 11,
+      "date": "2027-05-07",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part III: Research Frontiers",
+      "track": "Quantum Information",
+      "format": "Participant Paper Talk",
+      "title": "Dynamical Lie Algebras, Equivariant QML, Controllability & Barren Plateaus",
+      "speaker": "TBD (Sign up!)",
+      "location": "TBD",
+      "folder": "sessions/week-11-dynamical-lie-algebras",
+      "summary": "Lie-algebraic structure of parameterized quantum circuits and symmetric many-body dynamics: computing dynamical Lie algebras (DLA), exact variance formulas for barren plateaus, g-sim classical simulability, geometric/equivariant quantum neural networks, and locality-plus-symmetry restrictions on controllability.",
+      "math_topics": [
+        "Dynamical Lie algebra g = <i H_k>_Lie and semisimple/reductive decomposition",
+        "Adjoint representation and purity in the Lie algebra",
+        "G-equivariant parameterized gates and commutant algebras",
+        "Obstructions to universality under local G-symmetric unitaries"
+      ],
+      "physics_apps": [
+        "Unified Lie-algebraic theory explaining barren plateaus in deep variational circuits",
+        "Trade-off between trainability (poly-dim DLA) and classical simulability (g-sim)",
+        "Marvian's no-go theorem: local symmetric unitaries cannot generate all global symmetric unitaries"
+      ],
+      "guiding_questions": [
+        "When does a polynomial-dimensional dynamical Lie algebra avoid barren plateaus while simultaneously enabling efficient classical simulation?",
+        "Why does imposing U(1) or SU(2) symmetry on 2-local gates restrict the realizable global symmetric unitaries beyond simple charge conservation?",
+        "How do equivariant quantum circuit ansatze exploit representation theory to respect physical symmetries of lattice Hamiltonians?"
+      ],
+      "readings": [
+        "M. Ragone et al., A Lie Algebraic Theory of Barren Plateaus for Deep Parameterized Quantum Circuits, Nat. Commun. 15, 7172 (2024)",
+        "J. J. Meyer et al., Exploiting Symmetry in Variational Quantum Machine Learning, PRX Quantum 4, 010328 (2023)",
+        "I. Marvian, Restrictions on realizable unitary operations imposed by symmetry and locality, Nat. Phys. 18, 283 (2022)"
+      ]
+    },
+    {
+      "week": 12,
+      "date": "2027-05-14",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part III: Research Frontiers",
+      "track": "Quantum Many-Body / QI",
+      "format": "Participant Paper Talk",
+      "title": "Higher-D SPT Phases, Group Cohomology H^{d+1}(G, U(1)), 't Hooft Anomalies & Computational Power",
+      "speaker": "TBD (Sign up!)",
+      "location": "TBD",
+      "folder": "sessions/week-12-higher-spt-anomalies",
+      "summary": "Generalizing 1D projective representations to higher-dimensional group cohomology H^{d+1}(G, U(1)), anomalous non-on-site boundary symmetries ('t Hooft anomalies), SPT-protected transversal non-Clifford gates (e.g., CCZ), and SPT phases as universal resources for measurement-based quantum computation (MBQC).",
+      "math_topics": [
+        "Higher group cohomology H^{d+1}(G, U(1)) and cocycle models",
+        "Anomaly inflow and obstruction to gauging / on-site realization",
+        "Finite-depth local unitaries (FDLUs) and quantum cellular automata (QCA)",
+        "Brief overview of cobordism classification for fermionic SPTs"
+      ],
+      "physics_apps": [
+        "2D Levin-Gu Z_2 SPT and 3D bosonic SPT phases",
+        "Fault-tolerant non-Clifford transversal gates (CCZ) from SPT cocycle phases",
+        "Computational phases of matter: SPT order as a resource for MBQC"
+      ],
+      "guiding_questions": [
+        "How does a 3-cocycle in H^3(G, U(1)) manifest as an anomalous symmetry action on the 1D boundary of a 2D SPT?",
+        "Why do non-trivial SPT entanglers naturally generate transversal non-Clifford logical gates like CCZ in 3D topological codes?",
+        "What characterizes a 'computational phase of matter' where every ground state in an SPT phase supports universal MBQC?"
+      ],
+      "readings": [
+        "X. Chen, Z.-C. Gu, Z.-X. Liu & X.-G. Wen, Symmetry protected topological orders and the group cohomology of their symmetry group, Phys. Rev. B 87, 155114 (2013)",
+        "D. V. Else & C. Nayak, Classifying symmetry-protected topological phases through the anomalous action of the symmetry on the edge, Phys. Rev. B 90, 235137 (2014)",
+        "R. Raussendorf et al., A Computationally Universal Phase of Quantum Matter, Phys. Rev. Lett. 122, 090501 (2019)"
+      ]
+    },
+    {
+      "week": 13,
+      "date": "2027-05-21",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part III: Research Frontiers",
+      "track": "Bridge (QMB + QI)",
+      "format": "Participant Paper Talk",
+      "title": "Symmetry-Resolved Entanglement, Quantum Many-Body Scars & Commutant Algebras",
+      "speaker": "TBD (Sign up!)",
+      "location": "TBD",
+      "folder": "sessions/week-13-sre-scars-commutants",
+      "summary": "Probing symmetry sectors inside entanglement spectra (symmetry-resolved entanglement and entanglement asymmetry / quantum Mpemba effect), plus algebraic mechanisms of non-thermalizing quantum dynamics: spectrum-generating algebras for quantum many-body scars and commutant algebras for Hilbert space fragmentation.",
+      "math_topics": [
+        "Charged moments Tr(rho_A^n e^{i alpha Q_A}) and Fourier decomposition",
+        "Entanglement asymmetry via relative entropy to the G-twirled state",
+        "Bond algebras and their commutants C = Comm({H_alpha})",
+        "Restricted spectrum-generating algebras (RSGAs)"
+      ],
+      "physics_apps": [
+        "Equipartition of entanglement across symmetry sectors & the quantum Mpemba effect",
+        "Quantum many-body scars (PXP model, eta-pairing, SU(2) scar towers)",
+        "Strong vs. weak Hilbert space fragmentation in dipole-conserving and constrained systems"
+      ],
+      "guiding_questions": [
+        "How does entanglement asymmetry quantify dynamical symmetry restoration and reveal the quantum Mpemba effect?",
+        "Why do commutant algebras capture exponentially many invariant Krylov sectors (Hilbert space fragmentation) that cannot arise from any conventional Lie or finite symmetry group?",
+        "How does a restricted spectrum-generating algebra embed a non-thermalizing tower of scar eigenstates inside a chaotic spectrum?"
+      ],
+      "readings": [
+        "M. Goldstein & E. Sela, Symmetry-Resolved Entanglement in Many-Body Systems, Phys. Rev. Lett. 120, 200602 (2018)",
+        "F. Ares, S. Murciano & P. Calabrese, Entanglement asymmetry as a probe of symmetry breaking, Nat. Commun. 14, 2036 (2023)",
+        "S. Moudgalya & O. I. Motrunich, Hilbert Space Fragmentation and Commutant Algebras, Phys. Rev. X 12, 011050 (2022)"
+      ]
+    },
+    {
+      "week": 14,
+      "date": "2027-05-28",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "part": "Part III: Research Frontiers",
+      "track": "Frontier Synthesis",
+      "format": "Participant Paper Talk + Wrap-Up",
+      "title": "Beyond Groups: Higher-Form & Non-Invertible (Categorical) Symmetries + Seminar Wrap-Up",
+      "speaker": "TBD (Sign up!) + All Participants",
+      "location": "TBD",
+      "folder": "sessions/week-14-generalized-symmetries",
+      "summary": "Extending ordinary 0-form group symmetries to higher-form symmetries acting on extended loops/surfaces and non-invertible (fusion-category) symmetries such as lattice Kramers-Wannier duality defects, connecting topological order, quantum error-correcting codes, and open directions for next semester.",
+      "math_topics": [
+        "Higher-form (p-form) symmetries and topological symmetry operators",
+        "Non-invertible fusion rules (Ising / Tambara-Yamagami & Fibonacci categories)",
+        "Symmetry Topological Field Theory (SymTFT / topological holography) overview",
+        "Matrix product operator (MPO) realizations of non-invertible symmetries on the lattice"
+      ],
+      "physics_apps": [
+        "Topological order and CSS/stabilizer codes as spontaneously broken 1-form symmetries",
+        "Non-invertible Kramers-Wannier duality in the critical transverse-field Ising chain",
+        "Open research problems across quantum many-body physics and quantum information"
+      ],
+      "guiding_questions": [
+        "In what precise sense is the Z_2 toric code a spontaneously broken 1-form symmetry phase, and what are its logical operators in this language?",
+        "Why is the lattice Kramers-Wannier transformation non-invertible on a closed chain, and how do its fusion rules generalize a group multiplication table?",
+        "Which generalized-symmetry tools are most promising for designing new quantum error-correcting codes or exotic many-body phases?"
+      ],
+      "readings": [
+        "J. McGreevy, Generalized Symmetries in Condensed Matter, Annu. Rev. Condens. Matter Phys. 14, 57 (2023)",
+        "D. Gaiotto, A. Kapustin, N. Seiberg & B. Willett, Generalized Global Symmetries, JHEP 02, 172 (2015)",
+        "S.-H. Shao, What's Done Cannot Be Undone: TASI Lectures on Non-Invertible Symmetries (2023)"
+      ]
+    }
+  ]
+}
